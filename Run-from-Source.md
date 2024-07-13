@@ -16,6 +16,8 @@ Even though I do not recommend Safe Eyes users to run Safe Eyes from source, you
 
 The easiest way to install these runtime dependencies is installing the latest Safe Eyes using the installer provided for your system. Please check the [Installation](https://slgobinath.github.io/SafeEyes#installation) section for more details.
 
+If you are using GNOME, or LXDE/Openbox/other WMs, you will have to install the [appropriate backend](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon) for the tray icon to work.
+
 ### Run from Source
 1. Open a Terminal
 
