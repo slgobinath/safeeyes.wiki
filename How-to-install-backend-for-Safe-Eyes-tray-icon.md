@@ -10,7 +10,7 @@ If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Suppor
 LXDE/Pixel Desktop/Openbox/other WMs
 ---
 
-You will have to install [Snixembed](https://git.sr.ht/~steef/snixembed). 
+You will have to install [snixembed](https://git.sr.ht/~steef/snixembed). 
 
 ### Debian/Raspberry Pi OS/Ubuntu
 
