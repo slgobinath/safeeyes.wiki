@@ -1,4 +1,4 @@
-Budgie/Cinnamon/KDE/Lxqt/MATE/XFCE
+Budgie/Cinnamon/KDE/LxQt/MATE/XFCE
 ---
 Works out of the box.
 
