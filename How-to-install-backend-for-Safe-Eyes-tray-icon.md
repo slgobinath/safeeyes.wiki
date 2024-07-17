@@ -36,6 +36,10 @@ Finally, reboot, and Safe Eyes should work.
 
 Here is how to [compile](https://git.sr.ht/~steef/snixembed#building-and-installing) and install from source. Finally add `snixembed --fork` to startup applications, and reboot.
 
+Elementary OS/Pantheon
+---
+According to [this](https://github.com/orgs/elementary/discussions/413), Pantheon does not currently support a system tray.
+
 ----
 
 # Still did not work?
