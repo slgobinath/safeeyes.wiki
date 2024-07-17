@@ -38,8 +38,18 @@ Here is how to [compile](https://git.sr.ht/~steef/snixembed#building-and-install
 
 Elementary OS/Pantheon
 ---
-According to [this](https://github.com/orgs/elementary/discussions/413), Pantheon does not currently support a system tray.
+According to [this](https://github.com/orgs/elementary/discussions/413), Pantheon does not currently support a system tray out of the box. You will have to use [Wingpanel Comminity Indicators](https://github.com/MvBonin/wingpanel-community-indicators/)
 
+Enter the following commands one by one to download and install it, and add it to startup applications.
+```
+wget https://github.com/MvBonin/wingpanel-community-indicators/releases/download/2.0.10/com.github.mvbonin.wingpanel-community-indicators_2.0.10_amd64.deb
+sudo apt install ./com.github.mvbonin.wingpanel-community-indicators_2.0.10_amd64.deb
+mkdir -p ~/.config/autostart
+cp /etc/xdg/autostart/indicator-application.desktop ~/.config/autostart/
+sed -i 's/^OnlyShowIn.*/OnlyShowIn=Unity;GNOME;Pantheon;/' ~/.config/autostart/indicator-application.desktop
+```
+
+Reboot, and Safe Eyes should work!
 ----
 
 # Still did not work?
