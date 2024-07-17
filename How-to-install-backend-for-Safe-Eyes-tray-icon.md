@@ -50,6 +50,7 @@ sed -i 's/^OnlyShowIn.*/OnlyShowIn=Unity;GNOME;Pantheon;/' ~/.config/autostart/i
 ```
 
 Reboot, and Safe Eyes should work!
+
 ----
 
 # Still did not work?
