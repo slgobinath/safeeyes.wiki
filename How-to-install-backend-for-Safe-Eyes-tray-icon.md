@@ -58,7 +58,7 @@ Finally, reboot, and Safe Eyes should work.
 
 Here is how to [compile](https://git.sr.ht/~steef/snixembed#building-and-installing) and install from source. Finally add `snixembed --fork` to startup applications, and reboot.
 
-
+---
 # Still did not work?
 
 Please [create an issue](https://github.com/slgobinath/SafeEyes/issues), and add details about your system, and what you have tried.
