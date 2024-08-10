@@ -6,9 +6,8 @@ Works out of the box. If it does not work, please [create an issue](https://gith
 While Safe Eyes tray icon works out of the box in Ubuntu MATE (thanks to Ayatana indicators), it may not work outside Ubuntu MATE.
 
 There are two options.
-1. Use Ayatana Indicator plugin: Install `ayatana-indicator-application`, which is available in Debian based systems as well as the [AUR](https://aur.archlinux.org/packages/ayatana-indicator-application). Add "Indicator Applet Complete" to the panel, and remove the existing indicator applet from the panel. Reboot.
-2. If you don't want to install the Ayatana indicator, use `snixembed`, which acts as a bridge between the new status notifier and the legacy tray icon system. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed) install snixembed.
-
+1. Use `snixembed`, which acts as a bridge between the new status notifier and the legacy tray icon system. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed) install snixembed.
+2. Alternatively, use [Ayatana Indicator plugin](https://forums.linuxmint.com/viewtopic.php?t=380509) used in Ubuntu MATE. Reboot.
 
 # GNOME
 
@@ -22,7 +21,7 @@ You will have to install [snixembed](https://git.sr.ht/~steef/snixembed).
 
 ### Debian/Raspberry Pi OS/Ubuntu/Mint
 
-To do that in debian based systems (e.g. Raspberry Pi OS), run the following command (as a normal user, without `sudo` - it will automatically ask for your password). It will install snixembed, and add it to startup applications.
+To install it in debian based systems (e.g. Raspberry Pi OS), run the following command (as a normal user, without `sudo` - it will automatically ask for your password). It will install snixembed, and add it to startup applications.
 ```
 wget https://gist.githubusercontent.com/archisman-panigrahi/cd571ddea1aa2c5e2b4fa7bcbee7d5df/raw/setup-snixembed-debian.sh && sudo bash setup-snixembed-debian.sh
 ```
