@@ -4,7 +4,7 @@ Works out of the box. If it does not work, please [create an issue](https://gith
 
 # GNOME
 
-If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Support](https://extensions.gnome.org/extension/615/appindicator-support/) extension, and Safe Eyes should work immediately afterward.
+If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Support](https://extensions.gnome.org/extension/615/appindicator-support/) extension, and Safe Eyes should work immediately afterward. This extension is preinstalled in Ubuntu, where the tray icon works out of the box.
 
 # LXDE/Pixel Desktop/Openbox/other WMs
 
