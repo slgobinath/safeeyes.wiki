@@ -1,16 +1,16 @@
-Budgie/Cinnamon/KDE/LxQt/MATE/XFCE
----
-Works out of the box.
+# Budgie/Cinnamon/KDE/LxQt/MATE/XFCE
 
-GNOME
----
+Works out of the box. If it does not work, please [create an issue](https://github.com/slgobinath/SafeEyes/issues), and add details about your system.
+
+# GNOME
 
 If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Support](https://extensions.gnome.org/extension/615/appindicator-support/) extension, and Safe Eyes should work immediately afterward.
 
-LXDE/Pixel Desktop/Openbox/other WMs
----
+# LXDE/Pixel Desktop/Openbox/other WMs
 
 You will have to install [snixembed](https://git.sr.ht/~steef/snixembed). 
+
+## Installation of snixembed
 
 ### Debian/Raspberry Pi OS/Ubuntu/Mint
 
@@ -36,8 +36,8 @@ Finally, reboot, and Safe Eyes should work.
 
 Here is how to [compile](https://git.sr.ht/~steef/snixembed#building-and-installing) and install from source. Finally add `snixembed --fork` to startup applications, and reboot.
 
-Elementary OS/Pantheon
----
+# Elementary OS/Pantheon
+
 According to [this](https://github.com/orgs/elementary/discussions/413), Pantheon does not currently support a system tray out of the box. You will have to use [Wingpanel Comminity Indicators](https://github.com/MvBonin/wingpanel-community-indicators/)
 
 Enter the following commands one by one to download and install it, and add it to startup applications.
