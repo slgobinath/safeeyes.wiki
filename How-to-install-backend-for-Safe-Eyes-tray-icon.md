@@ -15,7 +15,7 @@ If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Suppor
 
 # LXDE/Pixel Desktop/Openbox/other WMs
 
-You will have to install `snixembed`. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed)
+You will have to install `snixembed`. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed).
 
 # Elementary OS/Pantheon
 
