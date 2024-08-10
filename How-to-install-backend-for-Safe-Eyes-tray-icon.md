@@ -47,6 +47,8 @@ wget https://gist.githubusercontent.com/archisman-panigrahi/cd571ddea1aa2c5e2b4f
 
 Now reboot, and Safe Eyes should work!
 
+In case you are curious to know what the above command does, [here](https://gist.github.com/archisman-panigrahi/cd571ddea1aa2c5e2b4fa7bcbee7d5df/) is the installation script it executes.
+
 ### Arch/Gentoo/Void
 
 These operating systems already have a packaged version. Please use your package manager.
