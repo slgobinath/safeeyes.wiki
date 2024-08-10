@@ -1,4 +1,4 @@
-# Budgie/Cinnamon/i3/KDE/LxQt/XFCE/Sway/
+# Budgie/Cinnamon/i3/KDE/LxQt/XFCE/Sway
 
 Works out of the box. If it does not work, please [create an issue](https://github.com/slgobinath/SafeEyes/issues), and add details about your system.
 
