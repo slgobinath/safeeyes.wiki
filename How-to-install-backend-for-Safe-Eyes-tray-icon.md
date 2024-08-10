@@ -1,6 +1,14 @@
-# Budgie/Cinnamon/KDE/LxQt/MATE/XFCE
+# Budgie/Cinnamon/KDE/LxQt/XFCE
 
 Works out of the box. If it does not work, please [create an issue](https://github.com/slgobinath/SafeEyes/issues), and add details about your system.
+
+# MATE
+While Safe Eyes tray icon works out of the box in Ubuntu MATE (thanks to Ayatana indicators), it may not work outside Ubuntu MATE.
+
+There are two options.
+1. Use Ayatana Indicator plugin: Install `ayatana-indicator-application`, which is available in Debian based systems as well as the [AUR](https://aur.archlinux.org/packages/ayatana-indicator-application). Add "Indicator Applet Complete" to the panel, and remove the existing indicator applet from the panel. Reboot.
+2. If you don't want to install the Ayatana indicator, use `snixembed`, which acts as a bridge between the new status notifier and the legacy tray icon system. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed) install snixembed.
+
 
 # GNOME
 
