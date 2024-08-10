@@ -2,13 +2,6 @@
 
 Works out of the box. If it does not work, please [create an issue](https://github.com/slgobinath/SafeEyes/issues), and add details about your system.
 
-# MATE
-While Safe Eyes tray icon works out of the box in Ubuntu MATE (thanks to Ayatana indicators), it may not work outside Ubuntu MATE.
-
-There are two options.
-1. Use `snixembed`, which acts as a bridge between the new status notifier and the legacy tray icon system. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed) install snixembed.
-2. Alternatively, use [Ayatana Indicator plugin](https://forums.linuxmint.com/viewtopic.php?t=380509) used in Ubuntu MATE. Reboot.
-
 # GNOME
 
 If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Support](https://extensions.gnome.org/extension/615/appindicator-support/) extension, and Safe Eyes should work immediately afterward.
@@ -17,7 +10,9 @@ If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Suppor
 
 You will have to install `snixembed`. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed).
 
-# Elementary OS/Pantheon
+# Pantheon (Elementary OS)
+
+This method was tested in Elementary OS 7.
 
 According to [this](https://github.com/orgs/elementary/discussions/413), Pantheon does not currently support a system tray out of the box. You will have to use [Wingpanel Comminity Indicators](https://github.com/MvBonin/wingpanel-community-indicators/)
 
@@ -31,6 +26,15 @@ sed -i 's/^OnlyShowIn.*/OnlyShowIn=Unity;GNOME;Pantheon;/' ~/.config/autostart/i
 ```
 
 Reboot, and Safe Eyes should work!
+
+# MATE
+While Safe Eyes tray icon works out of the box in Ubuntu MATE (thanks to Ayatana indicators), it may not work outside Ubuntu MATE.
+
+There are two options.
+1. Use `snixembed`, which acts as a bridge between the new status notifier and the legacy tray icon system. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed) install snixembed.
+2. Alternatively, use [Ayatana Indicator plugin](https://forums.linuxmint.com/viewtopic.php?t=380509) used in Ubuntu MATE. Reboot.
+
+---
 
 # Installation of snixembed
 
