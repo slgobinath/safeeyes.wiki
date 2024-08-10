@@ -32,7 +32,7 @@ While Safe Eyes tray icon works out of the box in Ubuntu MATE (thanks to Ayatana
 
 There are two options.
 1. Use `snixembed`, which acts as a bridge between the new status notifier and the legacy tray icon system. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed) install snixembed.
-2. Alternatively, use [Ayatana Indicator plugin](https://forums.linuxmint.com/viewtopic.php?t=380509) used in Ubuntu MATE. Reboot.
+2. Alternatively, install the [Ayatana Indicator plugin](https://forums.linuxmint.com/viewtopic.php?t=380509) used in Ubuntu MATE. Reboot.
 
 ---
 
