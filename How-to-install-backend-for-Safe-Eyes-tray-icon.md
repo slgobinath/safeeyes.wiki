@@ -54,7 +54,7 @@ These operating systems already have a packaged version. Please use your package
 [![Packaging status](https://repology.org/badge/vertical-allrepos/snixembed.svg)](https://repology.org/project/snixembed/versions)
 
 
-You will have to add `snixembed --fork` to startup applications (see [this](https://gist.github.com/archisman-panigrahi/cd571ddea1aa2c5e2b4fa7bcbee7d5df#file-setup-snixembed-debian-sh-L18) for how to).
+You will have to add `snixembed --fork` to startup applications (see [this](https://gist.github.com/archisman-panigrahi/cd571ddea1aa2c5e2b4fa7bcbee7d5df#file-setup-snixembed-debian-sh-L24) for how to).
 
 Finally, reboot, and Safe Eyes should work.
 
