@@ -38,7 +38,7 @@ There are two options.
 
 # Installation of snixembed
 
-### Debian/Raspberry Pi OS/Ubuntu/Mint
+### Debian/Ubuntu/Mint/Raspberry Pi OS
 
 To install it in debian based systems (e.g. Raspberry Pi OS), run the following command (as a normal user, without `sudo` - it will automatically ask for your password). It will install snixembed, and will automatically add it to startup applications.
 ```
