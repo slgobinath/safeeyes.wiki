@@ -1,4 +1,4 @@
-# Budgie/Cinnamon/i3/KDE/LxQt/XFCE/Sway
+# Budgie/Cinnamon/KDE/LxQt/XFCE/Sway
 
 Works out of the box. If it does not work, please [create an issue](https://github.com/slgobinath/SafeEyes/issues), and add details about your system.
 
@@ -6,9 +6,11 @@ Works out of the box. If it does not work, please [create an issue](https://gith
 
 If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Support](https://extensions.gnome.org/extension/615/appindicator-support/) extension, and Safe Eyes should work immediately afterward. This extension is preinstalled in Ubuntu, where the tray icon works out of the box.
 
-# LXDE/Pixel Desktop/Openbox/other WMs
+# LXDE/Pixel Desktop/Openbox/i3/other WMs
 
 You will have to install `snixembed`. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed).
+
+Note: In `i3`, some distros add out-of-box support for the tray icon backend we are using. If it does not work, you will have to install snixembed. 
 
 # Pantheon (Elementary OS)
 
