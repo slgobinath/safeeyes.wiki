@@ -62,6 +62,28 @@ You will have to add `snixembed --fork` to startup applications (see [this](http
 
 Finally, reboot, and Safe Eyes should work.
 
+
+### Nix with Home Manager
+
+You just have to add the following to your Home Manager configuration file:
+
+```nix
+{
+  ...
+  safeeyes.enable = true;
+  snixembed = {
+    enable = true;
+
+    beforeUnits = [
+      # https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon
+      "safeeyes.service"
+    ];
+  };
+}
+```
+
+Now reboot, and Safe Eyes should work!
+
 ### Other operating systems
 
 Here is how to [compile](https://git.sr.ht/~steef/snixembed#building-and-installing) and install from source. Finally add `snixembed --fork` to startup applications, and reboot.
