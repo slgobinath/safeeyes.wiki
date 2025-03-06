@@ -8,9 +8,7 @@ Even though I do not recommend Safe Eyes users to run Safe Eyes from source, you
 * `pip3`
 
 ### Runtime Dependencies
-* `gir1.2-appindicator3-0.1`
 * `gir1.2-notify-0.7`
-* `libappindicator-gtk3`
 * `python3-psutil`
 * `xprintidle`
 
