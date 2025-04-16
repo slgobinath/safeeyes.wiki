@@ -4,7 +4,13 @@ Works out of the box. If it does not work, please [create an issue](https://gith
 
 # GNOME
 
-If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Support](https://extensions.gnome.org/extension/615/appindicator-support/) extension, and Safe Eyes should work immediately afterward. This extension is preinstalled in Ubuntu, where the tray icon works out of the box.
+If you are using GNOME, install the [AppIndicator and KStatusNotifierItem Support](https://extensions.gnome.org/extension/615/appindicator-support/) extension and activate it, and Safe Eyes should work immediately afterward. This extension is preinstalled in Ubuntu, where the tray icon works out of the box.
+
+In Fedora, you can install (a version compatible with your GNOME version) with
+```
+sudo dnf install gnome-shell-extension-appindicator
+```
+In other DEs, install the extension manually.
 
 # LXDE/Pixel Desktop/Openbox/i3/other WMs
 
