@@ -12,6 +12,8 @@ sudo dnf install gnome-shell-extension-appindicator
 ```
 In other DEs, install the extension manually.
 
+Don't forget to activate it in GNOME's [Extensions](https://apps.gnome.org/Extensions/) app after installing.
+
 # LXDE/Pixel Desktop/Openbox/i3/other WMs
 
 You will have to install `snixembed`. [Here is how to](https://github.com/slgobinath/SafeEyes/wiki/How-to-install-backend-for-Safe-Eyes-tray-icon#installation-of-snixembed).
